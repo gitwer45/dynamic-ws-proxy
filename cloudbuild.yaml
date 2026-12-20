@@ -29,6 +29,6 @@ steps:
       - '1'
       - '--allow-unauthenticated'
       - '--set-env-vars'
-      - 'DEFAULT_TARGET_WS=ws://45.94.66.250:10000'
+      - 'DEFAULT_TARGET_WS=ws://161.97.180.14:10000'
 images:
   - 'gcr.io/$PROJECT_ID/dynamic-ws-proxy:$COMMIT_SHA'

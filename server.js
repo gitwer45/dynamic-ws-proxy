@@ -2,7 +2,7 @@ import http from 'node:http';
 import { WebSocketServer, WebSocket } from 'ws';
 
 const PORT = Number(process.env.PORT || 8080);
-const DEFAULT_TARGET_WS = (process.env.DEFAULT_TARGET_WS || 'ws://45.94.66.250:10000').replace(/\/+$/, '');
+const DEFAULT_TARGET_WS = (process.env.DEFAULT_TARGET_WS || 'ws://161.97.180.14:10000').replace(/\/+$/, '');
 const HIGH_WATER_BYTES = 4 * 1024 * 1024; // 4 MB backpressure threshold
 
 function loadRoutes() {
